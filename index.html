@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MODS MINECRAFT — Каталог 100+ модов</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header-banner">
+      <div class="header-content">
+        <span class="logo-mods">MODS</span>
+        <span class="logo-mc">MINECRAFT</span>
+      </div>
+    </header>
+
+    <div class="main-container">
+      <nav class="top-nav">
+        <button class="nav-btn active">Моды</button>
+        <button class="nav-btn">Скины</button>
+        <button class="nav-btn">Ресурспаки</button>
+        <button class="nav-btn">Модпаки</button>
+        <button class="nav-btn nav-more">>>></button>
+      </nav>
+
+      <div class="filter-section">
+        <div class="filter-tab-row">
+          <span class="filter-tab">Фильтр</span>
+          <span id="mods-counter" class="mods-counter">Найдено: 1020</span>
+        </div>
+
+        <div class="filter-body">
+          <div class="filter-options">
+            <div class="filter-titles">
+              <span>Версия</span>
+              <span>Установщик</span>
+            </div>
+            <div class="filter-tags">
+              <select id="version-filter" class="tag-select">
+                <option value="all" selected>Все версии</option>
+                <option value="1.21.11">1.21.11</option>
+                <option value="1.21.4">1.21.4</option>
+                <option value="1.20.1">1.20.1</option>
+                <option value="1.19.2">1.19.2</option>
+                <option value="1.18.2">1.18.2</option>
+                <option value="1.16.5">1.16.5</option>
+                <option value="1.12.2">1.12.2</option>
+              </select>
+
+              <select id="loader-filter" class="tag-select">
+                <option value="all" selected>Все</option>
+                <option value="Fabric">Fabric</option>
+                <option value="Forge">Forge</option>
+                <option value="NeoForge">NeoForge</option>
+                <option value="Quilt">Quilt</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="search-wrapper">
+            <input
+              type="text"
+              id="search-input"
+              class="search-input"
+              placeholder="Поиск среди 1000+ модов..."
+            />
+            <button id="search-btn" class="search-icon" title="Найти">
+              🔍
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="workspace">
+        <div class="content-column">
+          <main class="mods-grid" id="mods-grid"></main>
+
+          <div class="pagination" id="pagination"></div>
+        </div>
+
+        <aside class="sidebar-right"></aside>
+      </div>
+    </div>
+
+    <script src="mods_data.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
